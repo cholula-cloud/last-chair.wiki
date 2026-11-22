@@ -1,13 +1,13 @@
 # Lodge tiers
 
-Upgrading the lodge raises how many skiers can show up and how much **seating** hospitality venues give.
+Your lodge is the heart of the base. **Bigger lodge → more skiers can show up** and your **café-style spots seat more people** when folks need a break.
 
-| Tier | Name | Upgrade cost | Max skiers / day | Seat boost at café & similar |
-|------|------|--------------|------------------|------------------------------|
-| 1 | Base Lodge | — | 58 | 1× |
-| 2 | Village Lodge | $3,500 | 70 | 1.2× |
-| 3 | Grand Lodge | $9,000 | 84 | 1.4× |
+| Tier | What we call it | To upgrade | Skiers you can handle | Seats at lunch spots |
+|------|-----------------|------------|----------------------|----------------------|
+| 1 | Base Lodge | You start here | 58 | Normal |
+| 2 | Village Lodge | $3,500 | 70 | A bit roomier |
+| 3 | Grand Lodge | $9,000 | 84 | Plenty of tables |
 
-Higher tiers also unlock **more pads** to attach buildings (shops, garage, etc.).
+Upgrading also gives you **more places to attach** shops, a garage, school desk, and the rest.
 
-**Tip:** Plan parking and lift capacity for the tier cap — arrivals are limited by the lodge, not by parking alone.
+**Practical tip:** If you invite the mountain full of people but only run one slow lift, lines explode. Grow the lodge and the lifts together.

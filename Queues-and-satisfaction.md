@@ -1,10 +1,15 @@
 # Queues and satisfaction
 
-Guests care about **lift wait time**.
+Skiers are patient — but only up to a point.
 
-- Waits around **5 minutes or less** feel fine (design target).
-- Longer lines increase pain; very long waits push skiers to bail or refuel at the lodge.
+Most folks are fine waiting **about five minutes** on a chair. After that, moods dip. Long jams make people **give up on a run**, duck into the lodge, or leave unhappy.
 
-Satisfaction blends queues with snow quality, closed trails, hospitality, and other day factors.
+Your **satisfaction** score is the day’s vibe: snow, open trails, lines, food, and a bunch of small things.
 
-**Levers you control:** open enough lift capacity, don’t stack too many skiers on too few chairs, and keep the mountain in shape so people stay happy.
+**What you can do**
+
+- Add or upgrade lifts when the lot feels busy.
+- Open the right trails so traffic spreads out.
+- Keep snow decent so people feel the trip was worth it.
+
+You don’t control every skier’s path, but you control the hill they’re stuck on.

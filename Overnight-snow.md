@@ -1,29 +1,29 @@
 # Overnight snow
 
-Each night the sim updates **snow depth** and **quality** on trails.
+When you call it a night, the mountain doesn’t rest. Snow guns and groomers (when you have them) work until morning.
 
 ## Snow guns
 
-Guns cover trail **segments** you reach with wind and exposure. Good for holding snow in lean weather.
+Guns **add and hold snow** on trail sections you’ve wired up. They shine in lean winters and during thaws — if wind and exposure let them reach.
 
-## Groomer
+## The groomer
 
-The cat **smooths** snow where skiers actually ran. More runs → more feet to groom.
+The cat **combs** the snow, especially where crowds skied it messy. Busy days mean more trail to smooth.
 
-### Maintenance garage
+### Do you need a garage?
 
-| Lodge tier | Grooming |
-|------------|----------|
-| **1** | Full groom from the **base snowcat yard** (no building required) |
-| **2+** | Full groom only if you placed a **maintenance garage**; otherwise groom is weak |
+- **Base lodge (tier 1):** Your little **yard cat** can still groom properly — no garage required.
+- **Village or Grand lodge:** You need a **maintenance garage** on the hill for full groom. Without it, nights are softer on the smoothing side (guns can still help).
 
-## Groomer down (story beat)
+## “Groomer down” night
 
-Once per season you can hit a **groomer down** night:
+Once in a while Frank radios in: **your cat is dead.**
 
-- **Borrow a town cat** — pay a fee, groom runs as usual.
-- **Go without** — no groom coverage that night (guns can still help).
+You choose:
 
-## On the mountain (SM4)
+- **Borrow a town cat** — costs cash, but trails wake up combed.
+- **Go without** — save money; morning is **guns and natural snow only** (rougher underfoot).
 
-Trail snow **texture** can show **groomed vs gun-only** strips so you see what last night did.
+## Reading the slope
+
+On the 3D hill you can **see** where snow was groomed versus where guns did the work — handy when you’re learning what last night actually did.

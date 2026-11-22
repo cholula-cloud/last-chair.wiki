@@ -1,12 +1,12 @@
 # Story beats
 
-Some nights pause the desk for a **choice** before sleep. Examples:
+Some evenings the usual “close lifts → recap” pauses for a **moment at the desk**. Pick an option, then the night continues.
 
-| Beat | What happens |
-|------|----------------|
-| **School bus** | Offer a school group contract — accept or decline. |
-| **Groomer down** | Cat is out — borrow one or run guns-only tonight. |
+| Night | What’s going on |
+|-------|-----------------|
+| **School bus** | A school group might book a day. Take the contract or pass. |
+| **Groomer down** | The cat won’t run. Pay for a loaner or run the hill ungroomed. |
 
-Beats show once per arc (not every night). After you choose, the night recap continues and the next morning plays out with that decision baked in.
+These fire **once per beat**, not every night — they’re story punctuation, not chores.
 
-Other radio and desk moments are flavor; beats are the ones with buttons.
+Most radio chatter is flavor. Beats are the nights with **real buttons** and consequences tomorrow.

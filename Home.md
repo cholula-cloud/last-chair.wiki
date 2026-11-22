@@ -1,19 +1,18 @@
-# Last Chair
+# Welcome to Last Chair
 
-Slopes tycoon: run a small ski hill day by day — lifts, snow, lodge, guests.
+You’re the person at the desk on a small New England hill. Each day: open lifts, watch the weather, keep skiers happy, and decide what to fix after dark.
 
-**Play:** [cholula-cloud.github.io/last-chair/play/](https://cholula-cloud.github.io/last-chair/play/)
-
-**Code and long specs:** [github.com/cholula-cloud/last-chair](https://github.com/cholula-cloud/last-chair) (`docs/` folder)
+**Play in your browser:** [cholula-cloud.github.io/last-chair/play/](https://cholula-cloud.github.io/last-chair/play/)
 
 ---
 
-## Quick reference
+## Good things to know
 
-| Topic | Page |
-|-------|------|
-| Lodge size and skier cap | [[Lodge tiers]] |
-| Lift lines and mood | [[Queues and satisfaction]] |
-| Guns, grooming, garage | [[Overnight snow]] |
-| School bus, groomer down, etc. | [[Story beats]] |
-| Build and test the game | [[Contributing]] |
+| If you’re wondering… | Read this |
+|----------------------|-----------|
+| Why upgrade the lodge? | [[Lodge tiers]] |
+| Why are people grumpy in line? | [[Queues and satisfaction]] |
+| What happens while you sleep? | [[Overnight snow]] |
+| Those special nights with a choice | [[Story beats]] |
+
+Curious how the game is built? See [[Behind the scenes]].
